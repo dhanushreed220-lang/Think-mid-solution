@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Consultation | Think Med Solutions</title>
+<meta name="description" content="Book a free consultation with Think Med Solutions. Share your phone number and email to schedule a review of your medical billing and revenue cycle.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" id="nav">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#12857A" stroke-width="2.5"/>
+        <path d="M20 2C20 2 28 10 28 20C28 30 20 38 20 38" stroke="#F0A93B" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="4" fill="#F0A93B"/>
+      </svg>
+      Think Med Solutions
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="specialties.html">Specialties</a></li>
+      <li><a href="why-choose-us.html">Why Us</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="faq.html">FAQs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <span class="nav-phone">📞 10866 65627</span>
+      <a href="book.html" class="btn btn-accent">Book a Consultation</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Book a Consultation</div>
+    <div class="eyebrow">Book a Consultation</div>
+    <h1>Book your free consultation.</h1>
+    <p class="lede">Share your phone number and email and we'll confirm a time to walk through your billing workflow. You'll get an instant confirmation email — and our team will follow up personally.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px;">
+  <div class="wrap">
+    <div class="grid grid-2" style="align-items:flex-start;">
+
+      <div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div><h3>Tell us about your practice</h3><p>Fill in your contact details and a little about what you need help with.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div><h3>Get instant confirmation</h3><p>You'll receive a thank-you email the moment you submit the form.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div><h3>We follow up personally</h3><p>Our team reaches out by phone or email to confirm your consultation time.</p></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:24px;">
+          <h3 style="margin-bottom:6px;">Prefer to reach us directly?</h3>
+          <p style="margin-bottom:0;">📞 <a href="tel:+1086665627">10866 65627</a> &nbsp;·&nbsp; ✉️ <a href="mailto:midsolution570@gmail.com">midsolution570@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3 style="margin-bottom:4px;">Consultation Request</h3>
+        <p style="color:var(--ink-soft); font-size:0.9rem; margin-bottom:20px;">All fields marked * are required.</p>
+        <form id="bookingForm" class="tm-form" action="https://formsubmit.co/midsolution570@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New Consultation Booking — Think Med Solutions">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_autoresponse" value="Hi there, thank you for booking a free consultation with Think Med Solutions! We've received your request and a member of our team will contact you shortly at the phone number or email you provided. If you need anything in the meantime, call us at 10866 65627 or email midsolution570@gmail.com. — Think Med Solutions">
+          <input type="hidden" name="_next" value="">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="request_type" value="Consultation Booking">
+          <div class="field">
+            <label for="b_name">Full name *</label>
+            <input type="text" id="b_name" name="full_name" required placeholder="Jane Smith">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b_email">Email address *</label>
+              <input type="email" id="b_email" name="email" required placeholder="you@practice.com">
+            </div>
+            <div class="field">
+              <label for="b_phone">Phone number *</label>
+              <input type="tel" id="b_phone" name="phone_number" required placeholder="(555) 123-4567">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b_practice">Practice name</label>
+              <input type="text" id="b_practice" name="practice_name" placeholder="Smith Family Practice">
+            </div>
+            <div class="field">
+              <label for="b_specialty">Specialty</label>
+              <select id="b_specialty" name="specialty">
+                <option value="">Select one</option>
+                <option>Internal Medicine</option>
+                <option>Family Practice</option>
+                <option>Cardiology</option>
+                <option>Orthopaedics</option>
+                <option>Psychiatry</option>
+                <option>Urgent Care</option>
+                <option>Behavioural Health</option>
+                <option>Radiology</option>
+                <option>Dental</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b_date">Preferred date</label>
+              <input type="date" id="b_date" name="preferred_date">
+            </div>
+            <div class="field">
+              <label for="b_time">Preferred time</label>
+              <input type="time" id="b_time" name="preferred_time">
+            </div>
+          </div>
+          <div class="field">
+            <label for="b_message">What would you like to discuss?</label>
+            <textarea id="b_message" name="message" placeholder="e.g. denial rates, aging AR, switching billing providers..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent btn-block" id="bookingSubmitBtn">Book Consultation</button>
+          <p class="hint" style="margin-top:14px;">By submitting, you agree to be contacted by Think Med Solutions about your consultation. We don't share your details with third parties.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px;">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="#12857A" stroke-width="2.5"/>
+            <path d="M20 2C20 2 28 10 28 20C28 30 20 38 20 38" stroke="#F0A93B" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="4" fill="#F0A93B"/>
+          </svg>
+          Think Med Solutions
+        </div>
+        <p style="color:var(--ink-soft); font-size:0.92rem; max-width:32ch;">Accurate medical billing and revenue cycle management for US healthcare practices.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="why-choose-us.html">Why Choose Us</a></li>
+          <li><a href="specialties.html">Specialties</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Revenue Cycle Management</a></li>
+          <li><a href="services.html">Medical Billing</a></li>
+          <li><a href="services.html">Denial Management</a></li>
+          <li><a href="services.html">Eligibility Verification</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="tel:+1086665627">📞 10866 65627</a></li>
+          <li><a href="mailto:midsolution570@gmail.com">✉️ midsolution570@gmail.com</a></li>
+          <li><a href="book.html">Book a Consultation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Think Med Solutions. All rights reserved.</span>
+      <span>HIPAA-aware billing &amp; RCM for US healthcare practices.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

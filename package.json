@@ -1,0 +1,9 @@
+{
+  "name": "think-med-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Think Med Solutions — medical billing & revenue cycle management website (static site).",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
